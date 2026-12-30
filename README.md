@@ -154,6 +154,7 @@ _Interesting articles and case studies from BLE development_
 
 - [Scan and connect to BLE in background on iOS](https://medium.com/@cbartel/ios-scan-and-connect-to-a-ble-peripheral-in-the-background-731f960d520d) - Article discussing case study (for both firmware and app) of scanning and connecting to BLE device in background 
 - [Deep dive to iOS advertising in backgroud](http://www.davidgyoungtech.com/2020/05/07/hacking-the-overflow-area) - Delves into iOS's proprietary 'Overflow Area' for background Bluetooth advertising and it's possibilities and limitations for background data exchange.
+- [Why your BLE writes silently fail on iOS](https://shailendraram.com/blog/ble-writes-silently-failing-ios) - Debugging guide to five causes of lost CoreBluetooth writes, including write-without-response flow control, write length limits and peripherals that cannot keep up.
 
 ## Contributing
 
